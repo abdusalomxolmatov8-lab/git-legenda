@@ -1,4 +1,7 @@
-print("dls 27 qachon chiqadi")
+print("dls 27 qachon ")
 
 
+
+
+reversed
 

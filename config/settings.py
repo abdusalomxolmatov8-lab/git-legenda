@@ -3,6 +3,6 @@ env = Env()
 
 env.read_env()
 
-TOKEN = env.str('TOKEN')
+token = env.str('TOKEN')
 
 

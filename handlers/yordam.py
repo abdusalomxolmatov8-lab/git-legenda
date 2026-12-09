@@ -4,3 +4,5 @@ rt = Router()
 @rt.message(filters.Command("yordam"))
 async def start_hand(msg: types.Message):
     await msg.answer("sizga nima yordam bera olaman")
+
+
